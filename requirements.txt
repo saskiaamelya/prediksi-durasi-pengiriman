@@ -1,0 +1,8 @@
+# File ini akan diperbarui otomatis oleh export_model.py di Google Colab
+# agar versi library sama dengan versi yang digunakan saat model dilatih.
+streamlit>=1.36.0,<2.0
+numpy
+pandas
+scikit-learn
+scipy
+joblib
